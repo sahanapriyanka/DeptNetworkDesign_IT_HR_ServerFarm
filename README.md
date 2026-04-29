@@ -1,16 +1,16 @@
-## 👩‍💻 Author
+👩‍💻 Author
 Sahana Priyanka RS
 
 # DeptNetworkDesign_IT_HR_ServerFarm
 
-## 📌 Project Overview
+ 📌 Project Overview
 DeptNetworkDesign_IT_HR_ServerFarm is a network simulation project built using Cisco Packet Tracer. It models a segmented enterprise network with three departments—IT, HR, and Server Farm—along with secure guest wireless access.
 
 The project demonstrates core networking concepts such as VLAN segmentation, inter-VLAN routing, and centralized network services.
 
 ---
 
-## 🧩 Network Architecture
+🧩 Network Architecture
 The network is divided into multiple logical segments:
 
 - **IT Department** – Internal technical users
@@ -20,7 +20,7 @@ The network is divided into multiple logical segments:
 
 ---
 
-## ⚙️ Technologies & Concepts Used
+⚙️ Technologies & Concepts Used
 - VLAN Configuration
 - Inter-VLAN Routing (Router-on-a-Stick)
 - DHCP (Dynamic IP Assignment)
@@ -31,7 +31,7 @@ The network is divided into multiple logical segments:
 
 ---
 
-## 🔄 Key Features
+🔄 Key Features
 - Logical network segmentation using VLANs
 - Controlled communication using inter-VLAN routing
 - Centralized server infrastructure
@@ -40,7 +40,7 @@ The network is divided into multiple logical segments:
 
 ---
 
-## 🌐 Network Workflow
+🌐 Network Workflow
 1. Devices obtain IP addresses via DHCP
 2. DNS resolves domain names to IP addresses
 3. Traffic between VLANs is routed via the router
@@ -48,22 +48,16 @@ The network is divided into multiple logical segments:
 
 ---
 
-## 📂 Project Files
+📂 Project Files
 - `.pkt` file (Cisco Packet Tracer simulation)
 - Network topology and configurations
 
 ---
 
-## ▶️ How to Run
+▶️ How to Run
 1. Open the project in Cisco Packet Tracer
 2. Load the `.pkt` file
 3. Test connectivity using ping and web browser
 4. Verify DHCP, DNS, and HTTP services
 
 ---
-
-## 🎯 Learning Outcomes
-- Practical understanding of VLAN segmentation
-- Hands-on experience with inter-VLAN routing
-- Configuration of enterprise-level network services
-- Network design and troubleshooting skills
